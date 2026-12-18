@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#fff4f0">
+<meta name="description" content="An extremely dramatic apology from Saptaswa, made just for Sarah.">
+<title>Sarah, I'm sorry ♡</title>
+<style>
+:root {
+  --ink:#40222d; --rose:#db375e; --rose-dark:#ba2349; --paper:#fffdf9; --muted:#8e5c68; --line:#f4d6d9;
+}
+* {box-sizing:border-box}
+body{margin:0;min-height:100svh;color:var(--ink);font-family:ui-rounded,"Trebuchet MS",system-ui,sans-serif;background:#fff2ed;background-image:radial-gradient(ellipse at 8% 20%,#ffd9de 0,transparent 39%),radial-gradient(ellipse at 95% 85%,#fdd7cf 0,transparent 40%),radial-gradient(#eaa9b2 0.7px,transparent 0.7px);background-size:auto,auto,24px 24px;display:grid;place-items:center;padding:42px 18px;overflow-x:hidden}
+main{position:relative;width:min(100%,580px);isolation:isolate}
+.shadow-sheet{position:absolute;inset:12px 2px -3px 2px;transform:rotate(-3.4deg);background:#edb1bb;border:1px solid #e4a2b0;border-radius:26px;z-index:-2;box-shadow:0 20px 60px #8e42552b}
+.second-sheet{position:absolute;inset:7px -2px 3px;transform:rotate(2.5deg);background:#ffe5da;border:1px solid #f2c8c0;border-radius:26px;z-index:-1}
+.letter{position:relative;background:var(--paper);border:1px solid #efc8ca;border-radius:26px;padding:28px 44px 30px;text-align:center;box-shadow:0 12px 25px #733a401a;min-height:470px;overflow:hidden}
+.letter-header{display:flex;align-items:center;justify-content:space-between;gap:8px;text-align:left}
+.airmail{display:flex;align-items:center;gap:8px;color:var(--muted);font-weight:700;font-size:14px;letter-spacing:.07em;text-transform:uppercase}
+.stamp{width:54px;height:58px;background:#fbd9df;border:3px dotted #fffdf9;display:grid;place-items:center;outline:1px solid #f5c5cd;transform:rotate(7deg);font-size:27px;line-height:1;box-shadow:1px 2px 0 #eeb9c4;position:relative}
+.stamp::after{content:"";position:absolute;inset:4px;border:1px solid #e89ba9;pointer-events:none}
+.mascot{height:126px;margin:7px auto 4px;width:154px;position:relative;display:grid;place-items:center;animation:sway 3s infinite ease-in-out}
+.ear{position:absolute;width:43px;height:43px;border:3px solid #8e5c55;border-radius:50%;background:#d7a27c;top:9px;z-index:1}
+.ear::after{content:"";position:absolute;inset:7px;background:#f0b6a7;border-radius:50%}
+.ear.left{left:22px}.ear.right{right:22px}
+.face{position:absolute;top:21px;width:112px;height:95px;background:#eec29c;border:3px solid #8e5c55;border-radius:48% 48% 44% 44%;z-index:2;box-shadow:inset 0 -6px #e4ac87}
+.eye{position:absolute;top:35px;width:10px;height:14px;background:#573a37;border-radius:50%;box-shadow:inset 2px 2px #fff}
+.eye.left{left:26px}.eye.right{right:26px}
+.brow{position:absolute;width:16px;height:8px;border-top:3px solid #87544e;border-radius:50%;top:23px}
+.brow.left{left:20px;transform:rotate(-20deg)}.brow.right{right:20px;transform:rotate(20deg)}
+.blush{position:absolute;width:19px;height:10px;border-radius:50%;background:#efa49f;top:54px}
+.blush.left{left:12px}.blush.right{right:12px}
+.muzzle{position:absolute;width:36px;height:26px;border-radius:50%;background:#ffe5c8;top:49px;left:35px}
+.nose{width:13px;height:9px;border-radius:45% 45% 60% 60%;background:#80524e;position:absolute;left:12px;top:4px}
+.mouth{position:absolute;top:16px;left:12px;width:13px;height:7px;border-top:2px solid #80524e;border-radius:50%}
+.tiny-heart{position:absolute;z-index:3;bottom:1px;right:6px;font-size:36px;line-height:1;filter:drop-shadow(1px 3px 0 #bd6d6d32);transform:rotate(12deg)}
+.tear{display:none;position:absolute;width:8px;height:13px;border-radius:70% 30% 50% 50%;transform:rotate(45deg);background:#8ed5e9;left:22px;top:51px;z-index:4}
+.sad .tear{display:block;animation:teardrop .8s alternate infinite ease-in-out}
+.happy .mouth{border-top:0;border-bottom:3px solid #80524e;top:12px;height:10px}
+.happy .brow{transform:none}
+.eyebrow-text{color:var(--rose-dark);font-weight:800;letter-spacing:.15em;text-transform:uppercase;font-size:12px;margin:0 0 7px}
+h1{font-family:Georgia,"Times New Roman",serif;font-weight:600;font-size:clamp(36px,7vw,53px);line-height:1.02;letter-spacing:-.055em;margin:0 0 12px}
+h1 em{color:var(--rose);font-weight:500}
+.apology{font-size:clamp(16px,2.8vw,18px);line-height:1.55;max-width:410px;margin:0 auto;color:#694451}
+.perforation{margin:24px -44px 22px;position:relative;border:0;border-top:2px dashed #f0cad0}
+.perforation:before,.perforation:after{content:"";position:absolute;top:-11px;background:#ffd9d6;width:20px;height:20px;border-radius:100%}
+.perforation:before{left:-10px}.perforation:after{right:-10px}
+.question{font-weight:800;font-size:clamp(19px,4.5vw,24px);margin:0 0 15px;letter-spacing:-.035em}
+.choice{display:flex;justify-content:center;align-items:center;gap:12px;min-height:66px;flex-wrap:wrap}
+button{font-family:inherit;border:0;cursor:pointer;font-weight:900;letter-spacing:.03em;font-size:16px;min-height:49px;border-radius:15px;padding:13px 25px;transition:transform .2s,background .2s,box-shadow .2s;touch-action:manipulation}
+button:focus-visible{outline:3px solid #b8355e;outline-offset:5px}
+button:active{transform:scale(.96)}
+.yes{color:#fff;background:var(--rose);box-shadow:0 5px 0 var(--rose-dark),0 8px 14px #df63734d;transform:scale(var(--yesScale,1));min-width:152px}
+.yes:hover{background:#c82750;transform:scale(calc(var(--yesScale,1) + .03))}
+.no{color:#684952;background:#f7e9e7;border:1px solid #ebd1d0;box-shadow:0 3px 0 #e4c6c5;min-width:100px}
+.no:hover{background:#f2dedd}
+.reply{min-height:53px;display:grid;place-items:center;margin:13px auto 0;color:var(--rose-dark);font-weight:750;font-size:16px;line-height:1.4;max-width:400px}
+.reply.pop{animation:pop .3s ease-in-out}
+.signature{color:#a07178;font-size:14px;margin-top:12px;font-style:italic}
+.floating-heart{position:fixed;color:#e49ca9;opacity:.55;pointer-events:none;z-index:-3;animation:float 5s ease-in-out infinite;font-size:30px}
+.floating-heart:nth-of-type(1){top:14%;left:12%}.floating-heart:nth-of-type(2){top:23%;right:9%;animation-delay:-2s;font-size:38px}.floating-heart:nth-of-type(3){bottom:12%;left:19%;animation-delay:-1s;font-size:42px}.floating-heart:nth-of-type(4){bottom:19%;right:17%;animation-delay:-3s}
+.success{display:none;margin:6px auto 0}
+.letter.accepted .decision{display:none}
+.letter.accepted .success{display:block;animation:pop .5s ease-out}
+.success h2{font-family:Georgia,serif;font-size:36px;font-weight:500;letter-spacing:-.04em;margin:12px 0;color:var(--rose-dark)}
+.success p{line-height:1.55;font-size:17px;color:#694451}
+.reset{font-size:14px;padding:6px 14px;min-height:36px;color:var(--muted);background:transparent;text-decoration:underline;text-underline-offset:3px}
+.confetti{position:fixed;z-index:10;pointer-events:none;top:-30px;animation:fall var(--duration) var(--delay) linear forwards;color:var(--color);font-size:var(--size);left:var(--x)}
+@keyframes fall{to{transform:translate(var(--drift),110vh) rotate(600deg)}}
+@keyframes pop{0%{opacity:.1;transform:scale(.94)}100%{opacity:1;transform:scale(1)}}
+@keyframes sway{0%,100%{transform:rotate(-2deg)}50%{transform:rotate(2deg)}}
+@keyframes float{0%,100%{transform:translateY(0) rotate(-12deg)}50%{transform:translateY(-16px) rotate(7deg)}}
+@keyframes teardrop{to{transform:translateY(7px) rotate(45deg)}}
+@media(max-width:520px){body{padding:24px 16px}.letter{padding:23px 23px 25px;border-radius:23px}.perforation{margin:20px -23px}.stamp{width:45px;height:51px;font-size:23px}.mascot{margin:5px auto 0}.reply{margin-top:10px;min-height:53px}.yes{min-width:132px}.choice{gap:16px}button{padding:12px 22px}.floating-heart{opacity:.28}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition:none!important}.confetti{display:none}}
+</style>
+</head>
+<body>
+<span class="floating-heart" aria-hidden="true">♡</span><span class="floating-heart" aria-hidden="true">♥</span><span class="floating-heart" aria-hidden="true">♡</span><span class="floating-heart" aria-hidden="true">♥</span>
+<main>
+<div class="shadow-sheet" aria-hidden="true"></div><div class="second-sheet" aria-hidden="true"></div>
+<article class="letter" id="letter" aria-labelledby="headline">
+<header class="letter-header"><div class="airmail">💌 &nbsp; To: Sarah</div><div class="stamp" aria-hidden="true">♡</div></header>
+<div class="mascot" id="mascot" aria-hidden="true">
+<div class="ear left"></div><div class="ear right"></div>
+<div class="face"><div class="brow left"></div><div class="brow right"></div><div class="eye left"></div><div class="eye right"></div><div class="blush left"></div><div class="blush right"></div><div class="muzzle"><div class="nose"></div><div class="mouth"></div></div><div class="tear"></div></div>
+<div class="tiny-heart">💗</div>
+</div>
+<p class="eyebrow-text" id="eyebrow">An official boyfriend apology</p>
+<h1 id="headline">Sarah, <em>I’m sorry.</em></h1>
+<p class="apology" id="apology">I messed up. And instead of being normal, I made you a whole website. I’m really sorry, and I hope I can make it up to you. 🥺</p>
+<div class="decision">
+<div class="perforation" aria-hidden="true"></div>
+<p class="question">I forgive Saptaswa.</p>
+<div class="choice"><button type="button" class="yes" id="yes">YES 💗</button><button type="button" class="no" id="no">NO</button></div>
+<p id="reply" class="reply" aria-live="polite">Please consider the tiny bear's application.</p>
+</div>
+<div class="success" id="success" aria-live="polite" tabindex="-1">
+<div class="perforation" aria-hidden="true"></div>
+<h2>YAYYY! I love you! 💕</h2>
+<p>Thank you for giving this idiot another chance. You deserve the sweetest apology and all the hugs. I'll do better, Sarah.</p>
+<button class="reset" id="reset" type="button">Read the apology again</button>
+</div>
+<div class="signature">With love (and considerable embarrassment),<br><strong>Saptaswa ♡</strong></div>
+</article>
+</main>
+<script>
+(() => {
+  const yes = document.getElementById('yes'), no = document.getElementById('no'), reply = document.getElementById('reply');
+  const mascot = document.getElementById('mascot'), letter = document.getElementById('letter'), success = document.getElementById('success');
+  const messages = [
+    'Sarahhh, please click YES? Pretty please? 🥺',
+    'That hurt my tiny bear’s feelings. He is filing an appeal. 🧸',
+    'Are you sure? I am offering unlimited apology hugs. 🤗',
+    'Okay, adding emergency chocolate to the negotiations. 🍫',
+    'My lawyer says you should at least consider the YES button. (My lawyer is also the bear.)',
+    'I have no defence. Your Honour, I plead very, very sorry. 💌',
+    'Okay. No more negotiations. Take your time, Sarah. I’m here when you’re ready. ♡'
+  ];
+  let count = 0;
+  no.addEventListener('click', () => {
+    count++;
+    reply.textContent = messages[Math.min(count-1,messages.length-1)];
+    reply.classList.remove('pop'); void reply.offsetWidth; reply.classList.add('pop');
+    mascot.classList.add('sad');
+    yes.style.setProperty('--yesScale', Math.min(1.22, 1 + count * .04));
+  });
+  function celebrate() {
+    const colors = ['#db375e','#ee899a','#ffbda8','#e9648f','#d99dc3','#f5b6c8'];
+    for(let i=0;i<65;i++){
+      const el = document.createElement('span');
+      el.textContent = ['♥','✦','♡'][i%3];el.className='confetti';el.setAttribute('aria-hidden','true');
+      for (const [key,value] of Object.entries({'--x':Math.random()*100+'vw','--duration':2.4+Math.random()*2+'s','--delay':Math.random()*.8+'s','--size':12+Math.random()*18+'px','--drift':(Math.random()-.5)*190+'px','--color':colors[i%colors.length]}))el.style.setProperty(key,value);
+      document.body.appendChild(el);el.addEventListener('animationend',()=>el.remove(),{once:true});
+      setTimeout(()=>el.remove(),5500);
+    }
+  }
+  yes.addEventListener('click',()=>{
+    letter.classList.add('accepted');mascot.classList.remove('sad');mascot.classList.add('happy');
+    document.getElementById('eyebrow').textContent = 'Official verdict: forgiven!';
+    document.getElementById('headline').textContent = 'Thank you, Sarah!';
+    document.getElementById('apology').textContent = 'The apology bear lives to see another day.';
+    success.focus({preventScroll:true});celebrate();
+  });
+  document.getElementById('reset').addEventListener('click',()=>location.reload());
+})();
+</script>
+</body>
+</html>
